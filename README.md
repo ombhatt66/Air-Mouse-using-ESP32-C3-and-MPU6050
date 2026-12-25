@@ -8,7 +8,7 @@ Motion-controlled wireless mouse using ESP32-C3 and MPU6050.
 
 ## Features
 - Cursor control using hand motion
-- Joystick for scrolling
+- Long press the joystick to enter scroll mode, then move it up or down to scroll. And when again pressed long(2-3sec) will go back in normal mouse mode.
 - Wireless Bluetooth connection
 - Rechargeable battery
 - Custom PCB
@@ -18,7 +18,7 @@ Motion-controlled wireless mouse using ESP32-C3 and MPU6050.
 |---|---|
 | ESP32-C3 Mini | Main controller and Bluetooth |
 | MPU6050 | Motion sensing |
-| Joystick | Scrolling |
+| Joystick | Scrolling || Long press for scroll mode, up/down to scroll |
 | Custom PCB | Connects the components |
 | Battery | Portable power |
 | Charging module | Recharges the battery |
@@ -27,6 +27,10 @@ Motion-controlled wireless mouse using ESP32-C3 and MPU6050.
 1. The MPU6050 senses your hand movement.
 2. The ESP32-C3 converts the sensor data into cursor movement.
 3. The movement is sent to the computer over Bluetooth.
+4.  ## Scroll Mode
+1. Long press(2-3sec) the joystick button to enter scroll mode.
+2. Push the joystick up to scroll up.
+3. Push it down to scroll down.
 
 ## Getting Started
 1. Open the code from the `code` folder in the Arduino IDE.
