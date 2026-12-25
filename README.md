@@ -27,7 +27,7 @@ Motion-controlled wireless mouse using ESP32-C3 and MPU6050.
 1. The MPU6050 senses your hand movement.
 2. The ESP32-C3 converts the sensor data into cursor movement.
 3. The movement is sent to the computer over Bluetooth.
-4.  ## Scroll Mode
+## Scroll Mode
 1. Long press(2-3sec) the joystick button to enter scroll mode.
 2. Push the joystick up to scroll up.
 3. Push it down to scroll down.
